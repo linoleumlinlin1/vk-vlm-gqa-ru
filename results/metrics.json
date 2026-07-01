@@ -1,0 +1,6 @@
+{
+  "baseline_strict": 0.46,
+  "baseline_soft": 0.525,
+  "finetuned_strict": 0.475,
+  "finetuned_soft": 0.54
+}

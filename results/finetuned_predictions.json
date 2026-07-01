@@ -1,0 +1,1402 @@
+[
+  {
+    "question": "Полотенца белые и грязные?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Какого цвета свитер, который носит женщина?",
+    "ground_truth": "синий",
+    "raw_answer": "синий",
+    "predicted": "синий",
+    "correct": true
+  },
+  {
+    "question": "Из какого материала сделан знак стоп на верхушке столба?",
+    "ground_truth": "металл",
+    "raw_answer": "металл",
+    "predicted": "металл",
+    "correct": true
+  },
+  {
+    "question": "Какого цвета брюки?",
+    "ground_truth": "черные",
+    "raw_answer": "синие",
+    "predicted": "синие",
+    "correct": false
+  },
+  {
+    "question": "Какие предметы мебели сделаны из дерева?",
+    "ground_truth": "шкафы",
+    "raw_answer": "шкафы",
+    "predicted": "шкафы",
+    "correct": true
+  },
+  {
+    "question": "Какой предмет мебели высокий?",
+    "ground_truth": "полка",
+    "raw_answer": "стол",
+    "predicted": "стол",
+    "correct": false
+  },
+  {
+    "question": "Торт, который находится справа от девочки, выглядит коричневым и круглым?",
+    "ground_truth": "да",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": true
+  },
+  {
+    "question": "Что висит над цветами?",
+    "ground_truth": "картина",
+    "raw_answer": "книга",
+    "predicted": "книга",
+    "correct": false
+  },
+  {
+    "question": "На какой стороне изображения находятся книги?",
+    "ground_truth": "справа",
+    "raw_answer": "справа",
+    "predicted": "справа",
+    "correct": true
+  },
+  {
+    "question": "Как называется широкий предмет мебели?",
+    "ground_truth": "стул",
+    "raw_answer": "стул",
+    "predicted": "стул",
+    "correct": true
+  },
+  {
+    "question": "За чем находится этот забор, за коровой или за слоном?",
+    "ground_truth": "за слоном",
+    "raw_answer": "за слоном",
+    "predicted": "за слоном",
+    "correct": true
+  },
+  {
+    "question": "Брюки короткие и темного цвета?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "На каком предмете мебели лежит порошок, на кровати или на книжном шкафу?",
+    "ground_truth": "на кровати",
+    "raw_answer": "кровать",
+    "predicted": "кровать",
+    "correct": false
+  },
+  {
+    "question": "Блузка в полоску длинного рукава и розового цвета?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Ты думаешь, что дорога грязная?",
+    "ground_truth": "да",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": true
+  },
+  {
+    "question": "Имеет ли зеркало на стене серебристый цвет и круглую форму?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Каковы размеры бетонной тротуарной дорожки?",
+    "ground_truth": "большие",
+    "raw_answer": "маленькие",
+    "predicted": "маленькие",
+    "correct": false
+  },
+  {
+    "question": "Есть ли лошади перед белым забором?",
+    "ground_truth": "нет",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": false
+  },
+  {
+    "question": "Какое животное красивое?",
+    "ground_truth": "лошади",
+    "raw_answer": "лошадь",
+    "predicted": "лошадь",
+    "correct": false
+  },
+  {
+    "question": "Какая мебель сделана из такого же материала, как оконная рама, которая выглядит белой?",
+    "ground_truth": "книжный шкаф",
+    "raw_answer": "диван",
+    "predicted": "диван",
+    "correct": false
+  },
+  {
+    "question": "Какой рост у человека, стоящего рядом с другим человеком?",
+    "ground_truth": "высокий",
+    "raw_answer": "маленький",
+    "predicted": "маленький",
+    "correct": false
+  },
+  {
+    "question": "Как называется предмет мебели перед огромным зеркалом?",
+    "ground_truth": "диван",
+    "raw_answer": "диван",
+    "predicted": "диван",
+    "correct": true
+  },
+  {
+    "question": "Есть ли бумажные стаканы или тарелки?",
+    "ground_truth": "да",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": true
+  },
+  {
+    "question": "Как называется черный предмет мебели?",
+    "ground_truth": "книжный шкаф",
+    "raw_answer": "кровать",
+    "predicted": "кровать",
+    "correct": false
+  },
+  {
+    "question": "У занавесок и чашек одинаковый цвет?",
+    "ground_truth": "да",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": true
+  },
+  {
+    "question": "Какая одежда не является нарядной?",
+    "ground_truth": "рубашка",
+    "raw_answer": "кепка",
+    "predicted": "кепка",
+    "correct": false
+  },
+  {
+    "question": "Кого преследует мужчина?",
+    "ground_truth": "женщину",
+    "raw_answer": "женщину",
+    "predicted": "женщину",
+    "correct": true
+  },
+  {
+    "question": "Салфетка сделана из ткани или бумаги?",
+    "ground_truth": "бумага",
+    "raw_answer": "ткань",
+    "predicted": "ткань",
+    "correct": false
+  },
+  {
+    "question": "Какого цвета знак рядом со светофором?",
+    "ground_truth": "красный",
+    "raw_answer": "красного",
+    "predicted": "красного",
+    "correct": false
+  },
+  {
+    "question": "Озеро, которое кажется мокрым, выглядит спокойным?",
+    "ground_truth": "нет",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": false
+  },
+  {
+    "question": "Какого размера окно?",
+    "ground_truth": "маленькое",
+    "raw_answer": "большое",
+    "predicted": "большое",
+    "correct": false
+  },
+  {
+    "question": "Какое устройство находится справа от колонки?",
+    "ground_truth": "компьютер",
+    "raw_answer": "компьютер",
+    "predicted": "компьютер",
+    "correct": true
+  },
+  {
+    "question": "Какой прибор находится справа от контейнера, который меньше пылесоса?",
+    "ground_truth": "плита",
+    "raw_answer": "холодильник",
+    "predicted": "холодильник",
+    "correct": false
+  },
+  {
+    "question": "Какой предмет мебели показан?",
+    "ground_truth": "диван",
+    "raw_answer": "диван",
+    "predicted": "диван",
+    "correct": true
+  },
+  {
+    "question": "Есть ли шкаф слева от прибора у окна?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Из чего сделан телефон?",
+    "ground_truth": "пластик",
+    "raw_answer": "металл",
+    "predicted": "металл",
+    "correct": false
+  },
+  {
+    "question": "Что находится перед белой плиткой?",
+    "ground_truth": "кран",
+    "raw_answer": "шкаф",
+    "predicted": "шкаф",
+    "correct": false
+  },
+  {
+    "question": "В каком устройстве находится алкоголь?",
+    "ground_truth": "в блендере",
+    "raw_answer": "блендер",
+    "predicted": "блендер",
+    "correct": false
+  },
+  {
+    "question": "Этот стол круглый?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Что выше трубы?",
+    "ground_truth": "окно",
+    "raw_answer": "радиатор",
+    "predicted": "радиатор",
+    "correct": false
+  },
+  {
+    "question": "Стоят ли банки справа от кружек, которые стоят на плите?",
+    "ground_truth": "да",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": true
+  },
+  {
+    "question": "Что менее здоровое, зефир или малина?",
+    "ground_truth": "зефир",
+    "raw_answer": "малина",
+    "predicted": "малина",
+    "correct": false
+  },
+  {
+    "question": "Вы видите велосипеды или самокаты, которые не серые?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Животные разных видов?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Из какого материала сделан черный стул?",
+    "ground_truth": "металл",
+    "raw_answer": "дерево",
+    "predicted": "дерево",
+    "correct": false
+  },
+  {
+    "question": "Что находится перед улицей?",
+    "ground_truth": "деревья",
+    "raw_answer": "поле",
+    "predicted": "поле",
+    "correct": false
+  },
+  {
+    "question": "Девушка слева или справа от серебристого автомобиля?",
+    "ground_truth": "справа",
+    "raw_answer": "справа",
+    "predicted": "справа",
+    "correct": true
+  },
+  {
+    "question": "Монитор над клавиатурой серый и маленький?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Есть ли на этой фотографии и тарелка, и нож?",
+    "ground_truth": "нет",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": false
+  },
+  {
+    "question": "Какой это предмет мебели?",
+    "ground_truth": "кровать",
+    "raw_answer": "кровать",
+    "predicted": "кровать",
+    "correct": true
+  },
+  {
+    "question": "Какой прибор находится справа от контейнера?",
+    "ground_truth": "духовка",
+    "raw_answer": "микроволновка",
+    "predicted": "микроволновка",
+    "correct": false
+  },
+  {
+    "question": "Облачно ли на этой фотографии?",
+    "ground_truth": "да",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": false
+  },
+  {
+    "question": "Какого цвета стул справа от женщины?",
+    "ground_truth": "черный",
+    "raw_answer": "синий",
+    "predicted": "синий",
+    "correct": false
+  },
+  {
+    "question": "Пирс, который сделан из дерева, коричневый или, может быть, белый?",
+    "ground_truth": "коричневый",
+    "raw_answer": "коричневый",
+    "predicted": "коричневый",
+    "correct": true
+  },
+  {
+    "question": "Чего держится спортсмен?",
+    "ground_truth": "ракетку",
+    "raw_answer": "ракетку",
+    "predicted": "ракетку",
+    "correct": true
+  },
+  {
+    "question": "Что перед зданием?",
+    "ground_truth": "деревья",
+    "raw_answer": "машина",
+    "predicted": "машина",
+    "correct": false
+  },
+  {
+    "question": "Какая погода?",
+    "ground_truth": "облачно",
+    "raw_answer": "солнечная",
+    "predicted": "солнечная",
+    "correct": false
+  },
+  {
+    "question": "Ваза и унитаз, которые выглядят прямоугольными, оба белые?",
+    "ground_truth": "да",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": true
+  },
+  {
+    "question": "Какого цвета поле за забором?",
+    "ground_truth": "коричневый",
+    "raw_answer": "зелёного",
+    "predicted": "зелёного",
+    "correct": false
+  },
+  {
+    "question": "Как вы думаете, какая вещь сделана из хлопка?",
+    "ground_truth": "футболка",
+    "raw_answer": "шляпа",
+    "predicted": "шляпа",
+    "correct": false
+  },
+  {
+    "question": "На какой стороне находится аптечка?",
+    "ground_truth": "справа",
+    "raw_answer": "справа",
+    "predicted": "справа",
+    "correct": true
+  },
+  {
+    "question": "Соус одновременно жидкий и темный?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "В чём находится вода?",
+    "ground_truth": "стакан",
+    "raw_answer": "в стакане",
+    "predicted": "в стакане",
+    "correct": false
+  },
+  {
+    "question": "Какой вид транспортного средства черный?",
+    "ground_truth": "автобус",
+    "raw_answer": "автобус",
+    "predicted": "автобус",
+    "correct": true
+  },
+  {
+    "question": "Какое устройство находится справа от стула?",
+    "ground_truth": "ноутбук",
+    "raw_answer": "ноутбук",
+    "predicted": "ноутбук",
+    "correct": true
+  },
+  {
+    "question": "Эта девочка под мягкой игрушкой?",
+    "ground_truth": "нет",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": false
+  },
+  {
+    "question": "Вы видите дверь, которая не закрыта?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Кто держит белую еду внутри холодильника?",
+    "ground_truth": "женщина",
+    "raw_answer": "женщина",
+    "predicted": "женщина",
+    "correct": true
+  },
+  {
+    "question": "Какой кухонный предмет не тёплый?",
+    "ground_truth": "лопатка",
+    "raw_answer": "стол",
+    "predicted": "стол",
+    "correct": false
+  },
+  {
+    "question": "Какого размера рубашка?",
+    "ground_truth": "маленькая",
+    "raw_answer": "маленькая",
+    "predicted": "маленькая",
+    "correct": true
+  },
+  {
+    "question": "Какой твёрдости скейтпарк, на котором катается мужчина?",
+    "ground_truth": "твёрдый",
+    "raw_answer": "твёрдая",
+    "predicted": "твёрдая",
+    "correct": false
+  },
+  {
+    "question": "Как вы думаете, на что смотрит бейсболист перед судьей?",
+    "ground_truth": "на бейсбольный мяч",
+    "raw_answer": "на мяч",
+    "predicted": "на мяч",
+    "correct": false
+  },
+  {
+    "question": "Серф находится в нижней части или в верхней части изображения?",
+    "ground_truth": "в верхней",
+    "raw_answer": "в верхней",
+    "predicted": "в верхней",
+    "correct": true
+  },
+  {
+    "question": "С какой стороны изображения находится арбитр?",
+    "ground_truth": "слева",
+    "raw_answer": "слева",
+    "predicted": "слева",
+    "correct": true
+  },
+  {
+    "question": "Какой тип знака установлен на широком тротуаре?",
+    "ground_truth": "дорожный знак",
+    "raw_answer": "знак",
+    "predicted": "знак",
+    "correct": false
+  },
+  {
+    "question": "Есть ли на этом изображении черные ракетки или бейсбольные биты?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Как ты думаешь, кто на скейтборде?",
+    "ground_truth": "мальчик",
+    "raw_answer": "мальчик",
+    "predicted": "мальчик",
+    "correct": true
+  },
+  {
+    "question": "Выглядит ли велосипед на тротуаре красочным?",
+    "ground_truth": "да",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": true
+  },
+  {
+    "question": "Рубашка в полоску с длинными рукавами или с короткими?",
+    "ground_truth": "с короткими",
+    "raw_answer": "с короткими",
+    "predicted": "с короткими",
+    "correct": true
+  },
+  {
+    "question": "Кто стоит перед пластиковой вывеской?",
+    "ground_truth": "мужчина",
+    "raw_answer": "мужчина",
+    "predicted": "мужчина",
+    "correct": true
+  },
+  {
+    "question": "Деревья возле скалы низкие и зелёные?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Кто носит пальто?",
+    "ground_truth": "дама",
+    "raw_answer": "женщина",
+    "predicted": "женщина",
+    "correct": false
+  },
+  {
+    "question": "Он носит перчатку?",
+    "ground_truth": "нет",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": false
+  },
+  {
+    "question": "На чём едет человек?",
+    "ground_truth": "на мотоцикле",
+    "raw_answer": "мотоцикл",
+    "predicted": "мотоцикл",
+    "correct": false
+  },
+  {
+    "question": "На чем сидит человек справа от бутылки?",
+    "ground_truth": "на стуле",
+    "raw_answer": "стол",
+    "predicted": "стол",
+    "correct": false
+  },
+  {
+    "question": "Что использует мужчина?",
+    "ground_truth": "скейтборд",
+    "raw_answer": "скейтборд",
+    "predicted": "скейтборд",
+    "correct": true
+  },
+  {
+    "question": "Чистый ли потолок?",
+    "ground_truth": "да",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": true
+  },
+  {
+    "question": "Есть ли барные стулья или столы?",
+    "ground_truth": "да",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": false
+  },
+  {
+    "question": "Какой предмет мебели изготовлен из пластика?",
+    "ground_truth": "письменный стол",
+    "raw_answer": "стол",
+    "predicted": "стол",
+    "correct": false
+  },
+  {
+    "question": "Трибуны, которые не длинные, сделаны из дерева?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Хвост выглядит треугольным и красным?",
+    "ground_truth": "да",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": true
+  },
+  {
+    "question": "Галстук имеет другой цвет, чем туфли?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Какого цвета занавеска слева от подушек?",
+    "ground_truth": "жёлтая",
+    "raw_answer": "оранжевая",
+    "predicted": "оранжевая",
+    "correct": false
+  },
+  {
+    "question": "Как называется транспортное средство, изготовленное из того же материала, что и не короткий столб?",
+    "ground_truth": "фургон",
+    "raw_answer": "фургон",
+    "predicted": "фургон",
+    "correct": true
+  },
+  {
+    "question": "Коричневая колбаса лежит на тарелке?",
+    "ground_truth": "да",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": false
+  },
+  {
+    "question": "Что общего у пульта и телефона?",
+    "ground_truth": "материал",
+    "raw_answer": "цвет",
+    "predicted": "цвет",
+    "correct": false
+  },
+  {
+    "question": "На что смотрит мужчина?",
+    "ground_truth": "на двери",
+    "raw_answer": "клавиатура",
+    "predicted": "клавиатура",
+    "correct": false
+  },
+  {
+    "question": "С чем он играет?",
+    "ground_truth": "с контроллером Wii",
+    "raw_answer": "контроллер",
+    "predicted": "контроллер",
+    "correct": false
+  },
+  {
+    "question": "Кто сидит на маленькой кровати?",
+    "ground_truth": "мальчик",
+    "raw_answer": "ребенок",
+    "predicted": "ребенок",
+    "correct": false
+  },
+  {
+    "question": "Что это за место?",
+    "ground_truth": "дорога",
+    "raw_answer": "дорога",
+    "predicted": "дорога",
+    "correct": true
+  },
+  {
+    "question": "Пляж сухой и каменистый?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Бутылка вина и тостер сделаны из одного и того же материала?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Горшок для растений полный или пустой?",
+    "ground_truth": "полный",
+    "raw_answer": "пустой",
+    "predicted": "пустой",
+    "correct": false
+  },
+  {
+    "question": "Есть ли девочки справа от теннисной ракетки?",
+    "ground_truth": "да",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": true
+  },
+  {
+    "question": "Что находится перед зеркалом, слева от которого висят картины?",
+    "ground_truth": "кровать",
+    "raw_answer": "книга",
+    "predicted": "книга",
+    "correct": false
+  },
+  {
+    "question": "Есть ли забор перед кустами?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Где на картинке высокий игрок, слева или справа?",
+    "ground_truth": "слева",
+    "raw_answer": "справа",
+    "predicted": "справа",
+    "correct": false
+  },
+  {
+    "question": "Из чего сделано стекло?",
+    "ground_truth": "из стекла",
+    "raw_answer": "дерево",
+    "predicted": "дерево",
+    "correct": false
+  },
+  {
+    "question": "Пожарная машина на улице выглядит грязной и белой?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Какой предмет мебели находится под прямоугольным устройством?",
+    "ground_truth": "стул",
+    "raw_answer": "стул",
+    "predicted": "стул",
+    "correct": true
+  },
+  {
+    "question": "Выглядит ли шоколадный десерт круглым и зеленым?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Флаг выглядит спокойным и синим?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "На какой стороне картинки находится молодой человек?",
+    "ground_truth": "слева",
+    "raw_answer": "слева",
+    "predicted": "слева",
+    "correct": true
+  },
+  {
+    "question": "Есть ли какие-нибудь лампы над белой стойкой?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Какого цвета волосы у дамы, которая не антикварная?",
+    "ground_truth": "блонд",
+    "raw_answer": "белые",
+    "predicted": "белые",
+    "correct": false
+  },
+  {
+    "question": "Кто держит ракетку?",
+    "ground_truth": "девочка",
+    "raw_answer": "женщина",
+    "predicted": "женщина",
+    "correct": false
+  },
+  {
+    "question": "Как называется прямоугольный предмет мебели?",
+    "ground_truth": "письменный стол",
+    "raw_answer": "стол",
+    "predicted": "стол",
+    "correct": false
+  },
+  {
+    "question": "Какое животное висит над дорожкой, изображённое на картинке?",
+    "ground_truth": "жираф",
+    "raw_answer": "жираф",
+    "predicted": "жираф",
+    "correct": true
+  },
+  {
+    "question": "Находится ли низкий человек справа или слева от сумки, которая находится под столом?",
+    "ground_truth": "справа",
+    "raw_answer": "слева",
+    "predicted": "слева",
+    "correct": false
+  },
+  {
+    "question": "Мужчина справа или слева от слона, который стоит перед скамейками?",
+    "ground_truth": "справа",
+    "raw_answer": "справа",
+    "predicted": "справа",
+    "correct": true
+  },
+  {
+    "question": "Что висит на окне из стекла?",
+    "ground_truth": "шторы",
+    "raw_answer": "полотенце",
+    "predicted": "полотенце",
+    "correct": false
+  },
+  {
+    "question": "Как называются овощи, которые лежат на кухонном принадлежности, стоящей на столе?",
+    "ground_truth": "маринованные огурцы",
+    "raw_answer": "лук",
+    "predicted": "лук",
+    "correct": false
+  },
+  {
+    "question": "Что общего у книжного шкафа и сумки?",
+    "ground_truth": "цвет",
+    "raw_answer": "цвет",
+    "predicted": "цвет",
+    "correct": true
+  },
+  {
+    "question": "Кто игрок, который присел и смотрит?",
+    "ground_truth": "бэттер",
+    "raw_answer": "игрок",
+    "predicted": "игрок",
+    "correct": false
+  },
+  {
+    "question": "Какое это место?",
+    "ground_truth": "пастбище",
+    "raw_answer": "поле",
+    "predicted": "поле",
+    "correct": false
+  },
+  {
+    "question": "Есть ли у вас серебристые DVD-плееры или ноутбуки?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Сидит ли человек слева от ноутбука рядом с подарком, который находится рядом с мужчиной?",
+    "ground_truth": "да",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": false
+  },
+  {
+    "question": "К чему привязана веревка?",
+    "ground_truth": "к пальто",
+    "raw_answer": "пальто",
+    "predicted": "пальто",
+    "correct": false
+  },
+  {
+    "question": "Какое устройство находится рядом с компьютерной мышью?",
+    "ground_truth": "клавиатура",
+    "raw_answer": "экран",
+    "predicted": "экран",
+    "correct": false
+  },
+  {
+    "question": "Из чего сделан забор?",
+    "ground_truth": "из металла",
+    "raw_answer": "металл",
+    "predicted": "металл",
+    "correct": false
+  },
+  {
+    "question": "Какой предмет лежит на журнальном столике?",
+    "ground_truth": "пульт управления",
+    "raw_answer": "пульт",
+    "predicted": "пульт",
+    "correct": false
+  },
+  {
+    "question": "Кто наклоняется?",
+    "ground_truth": "футболист",
+    "raw_answer": "девочка",
+    "predicted": "девочка",
+    "correct": false
+  },
+  {
+    "question": "Тележка, которая находится слева от машины, металлическая и черная?",
+    "ground_truth": "да",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": false
+  },
+  {
+    "question": "Сидит ли человек, не являющийся женщиной, за партой?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Как называется этот предмет мебели?",
+    "ground_truth": "полка",
+    "raw_answer": "полка",
+    "predicted": "полка",
+    "correct": true
+  },
+  {
+    "question": "Какая мебель жёлтая?",
+    "ground_truth": "кровать",
+    "raw_answer": "кровать",
+    "predicted": "кровать",
+    "correct": true
+  },
+  {
+    "question": "Печь слева от плиты красная и квадратная?",
+    "ground_truth": "да",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": false
+  },
+  {
+    "question": "Как называется еда, которая лежит на белой тарелке рядом с вилкой?",
+    "ground_truth": "яйца",
+    "raw_answer": "книга",
+    "predicted": "книга",
+    "correct": false
+  },
+  {
+    "question": "Цвет подноса и разделочной доски одинаковый?",
+    "ground_truth": "нет",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": false
+  },
+  {
+    "question": "Диван и вентилятор одного цвета?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Есть ли красные самокаты или скейтборды?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Шляпа выглядит черно-белой?",
+    "ground_truth": "да",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": false
+  },
+  {
+    "question": "Что висит на стене?",
+    "ground_truth": "постер",
+    "raw_answer": "постер",
+    "predicted": "постер",
+    "correct": true
+  },
+  {
+    "question": "Настольная лампа находится в верхней или нижней части изображения?",
+    "ground_truth": "в верхней",
+    "raw_answer": "в верхней",
+    "predicted": "в верхней",
+    "correct": true
+  },
+  {
+    "question": "Что находится перед рубашкой, которую он носит?",
+    "ground_truth": "галстук",
+    "raw_answer": "шляпа",
+    "predicted": "шляпа",
+    "correct": false
+  },
+  {
+    "question": "Роскошное дерево за домом?",
+    "ground_truth": "нет",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": false
+  },
+  {
+    "question": "На чём стоит часы?",
+    "ground_truth": "тумбочка",
+    "raw_answer": "на столе",
+    "predicted": "на столе",
+    "correct": false
+  },
+  {
+    "question": "Подушки слева от неё квадратные и белые?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Какое это животное?",
+    "ground_truth": "слон",
+    "raw_answer": "слон",
+    "predicted": "слон",
+    "correct": true
+  },
+  {
+    "question": "Из какого материала сделан стул?",
+    "ground_truth": "металл",
+    "raw_answer": "кожа",
+    "predicted": "кожа",
+    "correct": false
+  },
+  {
+    "question": "Как называется животное, перед которым стоит обувь?",
+    "ground_truth": "кот",
+    "raw_answer": "кот",
+    "predicted": "кот",
+    "correct": true
+  },
+  {
+    "question": "Ковер такого же цвета, как растение?",
+    "ground_truth": "да",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": false
+  },
+  {
+    "question": "Человек носит шорты?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Перед чем находится забор?",
+    "ground_truth": "куст",
+    "raw_answer": "забор",
+    "predicted": "забор",
+    "correct": false
+  },
+  {
+    "question": "Какая мебель неудобная?",
+    "ground_truth": "журнальный столик",
+    "raw_answer": "диван",
+    "predicted": "диван",
+    "correct": false
+  },
+  {
+    "question": "На каком предмете мебели сидит мужчина в белом под кадром?",
+    "ground_truth": "диван",
+    "raw_answer": "диван",
+    "predicted": "диван",
+    "correct": true
+  },
+  {
+    "question": "Кто носит шляпу?",
+    "ground_truth": "мальчик",
+    "raw_answer": "мальчик",
+    "predicted": "мальчик",
+    "correct": true
+  },
+  {
+    "question": "Какой прибор стоит перед стеной?",
+    "ground_truth": "холодильник",
+    "raw_answer": "холодильник",
+    "predicted": "холодильник",
+    "correct": true
+  },
+  {
+    "question": "Видишь ли ты какие-нибудь чёрные компьютеры?",
+    "ground_truth": "да",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": false
+  },
+  {
+    "question": "Какое животное перед зеркалом?",
+    "ground_truth": "кот",
+    "raw_answer": "кот",
+    "predicted": "кот",
+    "correct": true
+  },
+  {
+    "question": "На фотографии есть и окна, и двери?",
+    "ground_truth": "да",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": true
+  },
+  {
+    "question": "Какого размера деревянный стол, большой или маленький?",
+    "ground_truth": "большой",
+    "raw_answer": "большой",
+    "predicted": "большой",
+    "correct": true
+  },
+  {
+    "question": "Что использует женщина за зеркалом?",
+    "ground_truth": "щётку",
+    "raw_answer": "зеркало",
+    "predicted": "зеркало",
+    "correct": false
+  },
+  {
+    "question": "Что перед бокалом для вина?",
+    "ground_truth": "столовые приборы",
+    "raw_answer": "бутылка",
+    "predicted": "бутылка",
+    "correct": false
+  },
+  {
+    "question": "Что держит человек перед стеной?",
+    "ground_truth": "бейсбольную биту",
+    "raw_answer": "биту",
+    "predicted": "биту",
+    "correct": false
+  },
+  {
+    "question": "Что стоит на полке в ванной?",
+    "ground_truth": "декорация",
+    "raw_answer": "посуда",
+    "predicted": "посуда",
+    "correct": false
+  },
+  {
+    "question": "Кто носит кроссовки?",
+    "ground_truth": "спортсмен",
+    "raw_answer": "женщина",
+    "predicted": "женщина",
+    "correct": false
+  },
+  {
+    "question": "Отличается ли цвет стола от цвета пола?",
+    "ground_truth": "нет",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": false
+  },
+  {
+    "question": "Есть ли какие-нибудь яблоки или апельсины, которые не очищены от кожуры?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Куклы, которые находятся слева от людей, выглядят большими и яркими?",
+    "ground_truth": "нет",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": false
+  },
+  {
+    "question": "Корова над травой выглядит маленькой?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Кто носит браслет?",
+    "ground_truth": "женщина",
+    "raw_answer": "женщина",
+    "predicted": "женщина",
+    "correct": true
+  },
+  {
+    "question": "На какой стороне находится женщина?",
+    "ground_truth": "слева",
+    "raw_answer": "слева",
+    "predicted": "слева",
+    "correct": true
+  },
+  {
+    "question": "С какой стороны зеркало?",
+    "ground_truth": "справа",
+    "raw_answer": "справа",
+    "predicted": "справа",
+    "correct": true
+  },
+  {
+    "question": "Рубашка выглядит бежевой и с короткими рукавами?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Большая бытовая техника белая или темная?",
+    "ground_truth": "темная",
+    "raw_answer": "белая",
+    "predicted": "белая",
+    "correct": false
+  },
+  {
+    "question": "Какой предмет мебели находится под светильником?",
+    "ground_truth": "стул",
+    "raw_answer": "стол",
+    "predicted": "стол",
+    "correct": false
+  },
+  {
+    "question": "Есть ли забор перед деревьями?",
+    "ground_truth": "нет",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": false
+  },
+  {
+    "question": "Чего держится скейтер?",
+    "ground_truth": "скейтборда",
+    "raw_answer": "скейтборд",
+    "predicted": "скейтборд",
+    "correct": false
+  },
+  {
+    "question": "Ожерелье выглядит серебристым и длинным?",
+    "ground_truth": "нет",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": true
+  },
+  {
+    "question": "Какого размера белое сиденье унитаза?",
+    "ground_truth": "маленькое",
+    "raw_answer": "маленькое",
+    "predicted": "маленькое",
+    "correct": true
+  },
+  {
+    "question": "Кто носит перчатку?",
+    "ground_truth": "ловец",
+    "raw_answer": "игрок",
+    "predicted": "игрок",
+    "correct": false
+  },
+  {
+    "question": "Кто держит весло?",
+    "ground_truth": "мужчина",
+    "raw_answer": "мужчина",
+    "predicted": "мужчина",
+    "correct": true
+  },
+  {
+    "question": "Что носит молодой человек?",
+    "ground_truth": "очки",
+    "raw_answer": "джинсы",
+    "predicted": "джинсы",
+    "correct": false
+  },
+  {
+    "question": "Какое животное находится слева от жирафа?",
+    "ground_truth": "бизон",
+    "raw_answer": "слон",
+    "predicted": "слон",
+    "correct": false
+  },
+  {
+    "question": "Забор находится позади машины?",
+    "ground_truth": "нет",
+    "raw_answer": "да",
+    "predicted": "да",
+    "correct": false
+  },
+  {
+    "question": "Что общее между сеткой и битой?",
+    "ground_truth": "материал",
+    "raw_answer": "цвет",
+    "predicted": "цвет",
+    "correct": false
+  },
+  {
+    "question": "Какая мебель тяжёлая?",
+    "ground_truth": "шкаф",
+    "raw_answer": "шкаф",
+    "predicted": "шкаф",
+    "correct": true
+  },
+  {
+    "question": "Что находится вокруг открытого окна?",
+    "ground_truth": "шторы",
+    "raw_answer": "подушка",
+    "predicted": "подушка",
+    "correct": false
+  },
+  {
+    "question": "Кто стоит рядом с рубашкой, которая кажется сине-белой?",
+    "ground_truth": "девочка",
+    "raw_answer": "женщина",
+    "predicted": "женщина",
+    "correct": false
+  },
+  {
+    "question": "Кто идет по пешеходному переходу?",
+    "ground_truth": "мужчина",
+    "raw_answer": "мужчина",
+    "predicted": "мужчина",
+    "correct": true
+  },
+  {
+    "question": "Находятся ли маленькие куклы слева от людей, стоящих за багажом?",
+    "ground_truth": "да",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": false
+  },
+  {
+    "question": "Что носит счастливая женщина?",
+    "ground_truth": "платье",
+    "raw_answer": "платье",
+    "predicted": "платье",
+    "correct": true
+  },
+  {
+    "question": "Трава короткая и зелёная?",
+    "ground_truth": "да",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": false
+  },
+  {
+    "question": "Что находится позади человека слева?",
+    "ground_truth": "лампа",
+    "raw_answer": "забор",
+    "predicted": "забор",
+    "correct": false
+  },
+  {
+    "question": "Сколько лет девочке, которая сидит?",
+    "ground_truth": "молода",
+    "raw_answer": "мало",
+    "predicted": "мало",
+    "correct": false
+  },
+  {
+    "question": "Какой длины юбка?",
+    "ground_truth": "длинная",
+    "raw_answer": "длинная",
+    "predicted": "длинная",
+    "correct": true
+  },
+  {
+    "question": "Какое устройство находится справа от мужчины?",
+    "ground_truth": "экран",
+    "raw_answer": "ноутбук",
+    "predicted": "ноутбук",
+    "correct": false
+  },
+  {
+    "question": "Какого цвета напиток посередине?",
+    "ground_truth": "светло-коричневый",
+    "raw_answer": "синий",
+    "predicted": "синий",
+    "correct": false
+  },
+  {
+    "question": "Стул, который не полностью черный, белый?",
+    "ground_truth": "белый",
+    "raw_answer": "нет",
+    "predicted": "нет",
+    "correct": false
+  }
+]
