@@ -25,7 +25,7 @@ vk-vlm-gqa-ru/
 ├── report.md
 ├── requirements.txt
 ├── vk-vlm-project.ipynb
-├── presentation.pptx
+├── presentation.pdf
 ├── results/
 ```
 
